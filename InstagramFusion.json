@@ -1,0 +1,99 @@
+{
+  "name": "Discord x Instagram Ultimate Dark",
+  "description": "Comprehensive Instagram-inspired OLED dark theme for mobile. Fully detailed semantic color scheme, OLED black base, custom accents, and preserved original profiles.",
+  "authors": [
+    {
+      "name": "Custom UI Architect",
+      "id": "000000000000000000"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#000000"],
+    "BACKGROUND_SECONDARY": ["#121212"],
+    "BACKGROUND_SECONDARY_ALT": ["#121212"],
+    "BACKGROUND_TERTIARY": ["#1c1c1e"],
+    "BACKGROUND_ACCENT": ["#262626"],
+    "BACKGROUND_FLOATING": ["#121212"],
+    "BACKGROUND_NESTED_FLOATING": ["#000000"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#000000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#121212"],
+    "BG_BASE_PRIMARY": ["#000000"],
+    "BG_BASE_SECONDARY": ["#121212"],
+    "BG_BASE_TERTIARY": ["#1c1c1e"],
+    "BG_SURFACE_OVERLAY": ["#121212"],
+    "BG_SURFACE_RAISED": ["#1c1c1e"],
+    
+    "TEXT_NORMAL": ["#f5f5f5"],
+    "TEXT_MUTED": ["#a8a8a8"],
+    "TEXT_LINK": ["#0095f6"],
+    "TEXT_LINK_LOW_SATURATION": ["#3897f0"],
+    "TEXT_POSITIVE": ["#4bb543"],
+    "TEXT_WARNING": ["#ffcc00"],
+    "TEXT_DANGER": ["#ed4956"],
+    "TEXT_BRAND": ["#0095f6"],
+    
+    "INTERACTIVE_NORMAL": ["#a8a8a8"],
+    "INTERACTIVE_HOVER": ["#ffffff"],
+    "INTERACTIVE_ACTIVE": ["#0095f6"],
+    "INTERACTIVE_MUTED": ["#555555"],
+    
+    "HEADER_PRIMARY": ["#ffffff"],
+    "HEADER_SECONDARY": ["#a8a8a8"],
+    
+    "CHAT_BACKGROUND": ["#000000"],
+    "CHAT_BANNER_BG": ["#121212"],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": ["#121212"],
+    
+    "SPOILER_HIDDEN_BACKGROUND": ["#262626"],
+    "SPOILER_REVEALED_BACKGROUND": ["#1c1c1e"],
+    
+    "KEYBOARD_INDICATOR": ["#0095f6"],
+    "RECENTS_BACKGROUND": ["#000000"],
+    
+    "INPUT_BACKGROUND": ["#1c1c1e"],
+    "MODAL_BACKGROUND": ["#121212"],
+    "MODAL_FOOTER_BACKGROUND": ["#000000"],
+    
+    "CARD_PRIMARY_BG": ["#121212"],
+    "CARD_SECONDARY_BG": ["#1c1c1e"],
+    
+    "DIVIDER": ["#262626"],
+    "BORDER_LIGHT": ["#262626"],
+    "BORDER_HEAVY": ["#363636"],
+    
+    "STATUS_ONLINE": ["#4bb543"],
+    "STATUS_DND": ["#ed4956"],
+    "STATUS_IDLE": ["#ffcc00"],
+    "STATUS_OFFLINE": ["#747f8d"],
+
+    "ACTIVITY_CARD_BACKGROUND": ["#121212"],
+    "PROFILE_BODY_BACKGROUND_HOVER": ["#1c1c1e"],
+
+    "MENTION_HIGHLIGHT": ["rgba(0, 149, 246, 0.15)"],
+    "MENTION_FOREGROUND": ["#0095f6"]
+  },
+  "rawColors": {
+    "BLACK": "#000000",
+    "WHITE": "#ffffff",
+    "PRIMARY_100": "#f5f5f5",
+    "PRIMARY_200": "#e1e1e1",
+    "PRIMARY_300": "#a8a8a8",
+    "PRIMARY_400": "#8e8e93",
+    "PRIMARY_500": "#555555",
+    "PRIMARY_600": "#262626",
+    "PRIMARY_630": "#1c1c1e",
+    "PRIMARY_660": "#121212",
+    "PRIMARY_700": "#121212",
+    "PRIMARY_800": "#000000",
+    "PRIMARY_900": "#000000",
+    "BRAND_360": "#0095f6",
+    "BRAND_500": "#0095f6",
+    "BRAND_560": "#0081d6",
+    "PLUM_18": "#000000",
+    "PLUM_20": "#121212"
+  },
+  "unsafe_actionSheet": {
+    "dark": true
+  }
+}
