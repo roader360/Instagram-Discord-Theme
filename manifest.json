@@ -1,0 +1,13 @@
+{
+  "name": "Instagram Layout Transformer",
+  "description": "Removes the native Discord server sidebar to enable Instagram-style full-screen navigation.",
+  "authors": [
+    {
+      "name": "Custom UI Architect",
+      "id": "000000000000000000"
+    }
+  ],
+  "main": "index.js",
+  "version": "1.0.0"
+}
+
